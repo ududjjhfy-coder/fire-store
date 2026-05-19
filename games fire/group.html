@@ -1,0 +1,59 @@
+﻿<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<title>المجموعة - FIRE STORE</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="group-page">
+  <div class="container">
+    <div class="header-card">
+      <div>
+        <p class="page-title">دردشة المجموعة</p>
+        <p class="page-subtitle">سجل دخولك وشارك الأعضاء في محادثة خاصة بأسلوب واتساب</p>
+      </div>
+    </div>
+    <div class="group-access">
+      <label>ادخل كلمة المرور:</label>
+      <input id="pwd" type="password" />
+      <button id="enterBtn">دخول</button>
+    </div>
+    <div id="profileForm" class="hidden">
+      <h2>سجل حسابك</h2>
+      <label>الاسم:</label>
+      <input id="profileName" type="text" placeholder="اسمك" />
+      <label>رابط صورة البروفايل:</label>
+      <input id="profileAvatar" type="text" placeholder="https://example.com/avatar.jpg" />
+      <button id="profileSaveBtn">حفظ الحساب</button>
+      <p class="group-note">يمكنك ترك صورة البروفايل فارغة لاستخدام صورة افتراضية.</p>
+    </div>
+    <div id="profileBox" class="hidden profile-box"></div>
+    <div id="memberList" class="member-list hidden">
+      <h2>أعضاء المجموعة</h2>
+      <div id="memberListItems" class="member-grid"></div>
+    </div>
+    <div id="chat" class="hidden">
+      <div class="chat-header">
+        <div class="group-info">
+          <img src="https://i.pravatar.cc/60?img=56" alt="مجموعة" class="group-avatar" />
+          <div>
+            <p class="group-title">مجموعة FIRE</p>
+            <p class="group-subtitle" id="groupSubtitle">محادثة خاصة • 4 أعضاء</p>
+          </div>
+        </div>
+        <button class="icon-btn" type="button" aria-label="خيارات">⋮</button>
+      </div>
+      <div class="chat-note">هذا هو شكل دردشة المجموعة. اكتب رسالة واضغط إرسال للبدء.</div>
+      <ul class="message-list" id="message-list"></ul>
+      <div class="message-form">
+        <input id="msg" placeholder="اكتب رسالة..." />
+        <button id="sendBtn">إرسال</button>
+      </div>
+    </div>
+  </div>
+  <script src="group.js"></script>
+</body>
+</html>
+
+
+
